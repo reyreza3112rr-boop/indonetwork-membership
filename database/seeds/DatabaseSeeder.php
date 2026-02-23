@@ -11,6 +11,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        // $this->call(UsersTableSeeder::class);
+        Role::create(['name' => 'admin']);
+        Role::create(['name' => 'staff']);
     }
 }
